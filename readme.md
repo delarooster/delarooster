@@ -3,9 +3,7 @@
 │ DELAROOSTER OS v8.0                               [ ONLINE ] │
 │ ──────────────────────────────────────────────────────────── │
 │ > whoami                                                     │
-│   Austin DeLaRosa // Principal Cloud Architect               │
-│ > uptime                                                     │
-│   10+ years shipping Azure + AWS infrastructure              │
+│   Austin DeLaRosa // Technical Principal                     │
 │ > ps aux | grep agent                                        │
 │   story-loop   verifier   pr-judge   cold-start              │
 │ > cat /etc/motd                                              │
@@ -16,9 +14,16 @@
 
 # Austin DeLaRosa
 
-**Principal Cloud Architect | Platform Engineer | Building agentic delivery systems**
+**Technical Principal | Platform Engineering Leadership | Building agentic delivery systems**
 
-I design secure, scalable cloud platforms on Azure and AWS, and I build the AI agent workflows that ship changes to them. Zero-trust architecture, Infrastructure as Code, and delivery pipelines where agents do the typing and humans make the calls.
+I lead platform engineering on Azure and AWS, and I build the AI agent workflows that ship changes to it. Zero-trust architecture, Infrastructure as Code, and delivery pipelines where agents do the typing and humans make the calls.
+
+## ▶ Start here
+
+1. [`skills`](https://github.com/delarooster/skills): the agent skills, commands, and guardrails I use every day with Claude Code, Codex, and OpenCode.
+2. [The independent PR judge](https://github.com/delarooster/skills/blob/main/agents/pr-judge.md): a reviewer agent that writes an evidence-backed verdict on every pull request, with no stake in the code.
+3. [The story loop](https://github.com/delarooster/skills/tree/main/skills/story-loop): how parallel coding agents pick up work, open stacked PRs, and wait for a human to merge.
+4. [austindelarosa.com](https://www.austindelarosa.com): the rest.
 
 ---
 
@@ -30,19 +35,20 @@ I design secure, scalable cloud platforms on Azure and AWS, and I build the AI a
 - **Instruction sets as code**: a shared agent ruleset across repos, scored on six dimensions (density, contradictions, redundancy, specificity, coverage, token efficiency) with dated eval reports.
 - **MCP and Semantic Kernel** integrations for infrastructure workflows.
 
-📦 [`skills`](https://github.com/delarooster/skills): the agent skills, commands, and guardrails I use daily with Claude Code, Codex, and OpenCode
 📦 [`agent-workflows`](https://github.com/delarooster/agent-workflows): agent workflow experiments in C#
 
 ---
 
 ## ☁️ Cloud & Platform Work
 
-- Architected Azure Landing Zones with zero-trust security, reducing public exposure by **95%**
-- Modernized legacy .NET apps from AWS Beanstalk to containerized EKS, cutting costs by **60%**
-- Delivered AKS infrastructure with GitOps (Flux), reducing operations overhead by **30%**
-- Led an enterprise IoT platform migration from AWS to Azure with full security controls
+- Architected an Azure landing zone on hub-spoke networking and private connectivity, reducing public exposure by **95%**
+- Established a zero-trust framework with identity governance and automated workflows, cutting manual operations by **70%**
+- Rebuilt a legacy monolith as a containerized cloud-native platform, cutting operating costs by **60%**
+- Delivered a cost-optimized Kubernetes architecture on Azure with Terraform and GitOps, cutting operating costs by **30%**
+- Led an enterprise IoT platform migration from AWS to Azure on Kubernetes
+- Led the move to standardized CI/CD, improving deployment velocity by **70%**
+- Built the Azure integration patterns connecting line-of-business applications to Dynamics 365
 - Built a delivery metrics platform on Azure Functions and Grafana for real-time engineering insight
-- Engineered a cloud-native Dynamics 365 architecture, improving deployment velocity by **70%**
 
 ---
 
@@ -101,7 +107,7 @@ I design secure, scalable cloud platforms on Azure and AWS, and I build the AI a
 
 ## 📫 Connect
 
-Open to conversations about cloud architecture, platform engineering, and putting AI agents to work in real delivery pipelines.
+Happy to talk shop about cloud architecture, platform engineering, and putting AI agents to work in real delivery pipelines.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/austindelarosa)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:austin.delarosa@gmail.com)
